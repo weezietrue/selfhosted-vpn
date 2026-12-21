@@ -1,49 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T06:32:41Z",
+  "updated_at": "2026-12-21T22:31:49Z",
   "expires_at": "2026-12-27",
-  "configs": [
-    {
-      "name": "VPNBook-US-Virginia",
-      "filename": "VPNBook-US-Virginia.conf",
-      "provider": "VPNBook",
-      "region": "US - Virginia",
-      "content": "[Interface]\nPrivateKey = UMc9/TfhiUCkSEuQmwUQizUpczmcFX8KBGjc9s1fdFw=\nAddress = 10.104.4.227/32\nDNS = 1.1.1.1, 8.8.8.8\n\n[Peer]\nPublicKey = YLaLJahXZ6NuASXQLPl0eUPVAypirpaLuuO7tZa2bmo=\nEndpoint = 147.135.15.16:25018\nAllowedIPs = 0.0.0.0/0, ::/0\nPersistentKeepalive = 25\n"
-    },
-    {
-      "name": "VPNBook-US-Oregon",
-      "filename": "VPNBook-US-Oregon.conf",
-      "provider": "VPNBook",
-      "region": "US - Oregon",
-      "content": "[Interface]\nPrivateKey = EE/n6FXxJLg70OUkStJfClCyWTur6mLNcJQDeefP+UI=\nAddress = 10.104.4.81/32\nDNS = 1.1.1.1, 8.8.8.8\n\n[Peer]\nPublicKey = Rn6w1t6actF9XC0bMIXxO25rf31uFqm2/n5sYyK1UzQ=\nEndpoint = 147.135.37.178:25018\nAllowedIPs = 0.0.0.0/0, ::/0\nPersistentKeepalive = 25\n"
-    },
-    {
-      "name": "VPNBook-Canada",
-      "filename": "VPNBook-Canada.conf",
-      "provider": "VPNBook",
-      "region": "Canada",
-      "content": "[Interface]\nPrivateKey = 4ExsMx9/mP5HkzgHC95kUPQOF3NXukkHEPZ5bAQBVkw=\nAddress = 10.104.0.207/32\nDNS = 1.1.1.1, 8.8.8.8\n\n[Peer]\nPublicKey = Iq0kTIp79YgI45+vVMOTfYZSbydVUoLnNe0mt88CViI=\nEndpoint = 144.217.253.149:25018\nAllowedIPs = 0.0.0.0/0, ::/0\nPersistentKeepalive = 25\n"
-    },
-    {
-      "name": "VPNBook-UK",
-      "filename": "VPNBook-UK.conf",
-      "provider": "VPNBook",
-      "region": "UK",
-      "content": "[Interface]\nPrivateKey = UCPAxUlw41vlCMi6KDRClLw96udgOuMRMvvAFDWFXmw=\nAddress = 10.104.3.47/32\nDNS = 1.1.1.1, 8.8.8.8\n\n[Peer]\nPublicKey = kidsleivLY90mCDWkRg7gZqnUjh2KciBe07sTSn4dz4=\nEndpoint = 145.239.252.205:25018\nAllowedIPs = 0.0.0.0/0, ::/0\nPersistentKeepalive = 25\n"
-    },
-    {
-      "name": "VPNBook-Germany",
-      "filename": "VPNBook-Germany.conf",
-      "provider": "VPNBook",
-      "region": "Germany",
-      "content": "[Interface]\nPrivateKey = wPaTN1KQS9HLj2YNjkK8qWTYPdcDfhn/GS+pj4K1aUM=\nAddress = 10.104.8.199/32\nDNS = 1.1.1.1, 8.8.8.8\n\n[Peer]\nPublicKey = Fwt2sU9t7zRQye4BP/5IsO3dZjvRVR5hO5JD+6JFAEs=\nEndpoint = 51.75.145.20:25018\nAllowedIPs = 0.0.0.0/0, ::/0\nPersistentKeepalive = 25\n"
-    },
-    {
-      "name": "VPNBook-France",
-      "filename": "VPNBook-France.conf",
-      "provider": "VPNBook",
-      "region": "France",
-      "content": "[Interface]\nPrivateKey = 0CdqXkCvvg8iTh4+6tcELUOqlFnIaT6+WSMDKdP6IlM=\nAddress = 10.104.1.184/32\nDNS = 1.1.1.1, 8.8.8.8\n\n[Peer]\nPublicKey = xiBz8NwkzDXoGBawBfEy8MHg4YjGpQaLNkyqzudaZjs=\nEndpoint = 5.196.64.200:25018\nAllowedIPs = 0.0.0.0/0, ::/0\nPersistentKeepalive = 25\n"
-    }
-  ]
+  "configs": []
 }
