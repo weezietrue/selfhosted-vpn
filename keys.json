@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-21T06:32:36Z",
+  "keys": [
+    {
+      "id": "elijah-owner",
+      "label": "Elijah (Owner)",
+      "sha256": "69166bf0f45c11ac4397c0cd2e3bdbddfcc301148075295ba9596b804bb32d48",
+      "active": true,
+      "created_at": "2026-12-21T06:32:36Z"
+    }
+  ]
+}
