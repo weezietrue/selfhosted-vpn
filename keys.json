@@ -1,20 +1,5 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:29:19Z",
-  "keys": [
-    {
-      "id": "elijah-owner",
-      "label": "Elijah (Owner)",
-      "sha256": "69166bf0f45c11ac4397c0cd2e3bdbddfcc301148075295ba9596b804bb32d48",
-      "active": false,
-      "created_at": "2026-12-21T06:32:36Z"
-    },
-    {
-      "id": "weezie",
-      "label": "weezie",
-      "sha256": "bc2e030e79cf3d55aeb8589a70f11f2eb39f8f3458b2c958fb0eb57804ce3a21",
-      "active": false,
-      "created_at": "2026-12-21T06:41:09Z"
-    }
-  ]
+  "updated_at": "2026-12-21T07:38:27Z",
+  "keys": []
 }
