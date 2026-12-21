@@ -1,5 +1,13 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-21T07:38:27Z",
-  "keys": []
+  "updated_at": "2026-12-21T07:41:22Z",
+  "keys": [
+    {
+      "id": "weezie",
+      "label": "weezie",
+      "sha256": "53eceff6479d47e4b2cd4a5cea7ab482f94afd33525451924a9d3f337d018398",
+      "active": true,
+      "created_at": "2026-12-21T07:41:22Z"
+    }
+  ]
 }
